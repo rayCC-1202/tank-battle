@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>坦克大战 Tank Battle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game-container">
+    <div id="hud">
+        <div class="hud-item">关卡 <span id="level">1</span></div>
+        <div class="hud-item">得分 <span id="score">0</span></div>
+        <div class="hud-item">生命 <span id="lives">3</span></div>
+        <div class="hud-item">敌人 <span id="enemies">0</span></div>
+    </div>
+    <canvas id="game" width="800" height="600"></canvas>
+    <div id="menu" class="overlay">
+        <h1>坦克大战</h1>
+        <p class="subtitle">TANK BATTLE</p>
+        <div class="controls">
+            <p><b>WASD / 方向键</b> — 移动</p>
+            <p><b>空格</b> — 射击</p>
+            <p><b>P</b> — 暂停</p>
+        </div>
+        <button id="start-btn">开始游戏</button>
+    </div>
+    <div id="game-over" class="overlay hidden">
+        <h1 id="end-title">游戏结束</h1>
+        <p>最终得分: <span id="final-score">0</span></p>
+        <p>到达关卡: <span id="final-level">1</span></p>
+        <button id="restart-btn">再来一局</button>
+    </div>
+    <div id="pause" class="overlay hidden">
+        <h1>暂停</h1>
+        <p>按 P 继续</p>
+    </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
